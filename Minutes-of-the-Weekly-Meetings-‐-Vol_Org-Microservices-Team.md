@@ -6,5 +6,4 @@ Scope & Accessibility: For convenience, the minutes of every meeting will be rec
 
 ***
 # Table of Contents
-
-Day and Time:
+## Day and Time:
