@@ -5,5 +5,5 @@ Purpose: This document serves as a structured record of our weekly meetings, cap
 Scope & Accessibility: For convenience, the minutes of every meeting will be recorded and posted on the corresponding repository's Wiki tab. To preserve transparency and encourage cooperation, this documentation is made available to the general public.
 
 ***
-# Table of Contents
-## Day and Time:
+## Table of Contents
+ ### Day and Time:
